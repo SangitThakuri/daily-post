@@ -1,0 +1,16 @@
+{
+  "name": "daily-motivation-bot",
+  "version": "1.0.0",
+  "description": "Generates and posts one high-quality motivational article + image per day, and shares it to a Facebook Page.",
+  "main": "daily-post.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node daily-post.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
